@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Vaihda 1000% Äärimmäinen Tila"
   },
-  "resetBtnTitle": {
-    "message": "Aseta 100%"
-  },
   "langSelectTitle": {
     "message": "Vaihda kieli"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Synkronoitu!"
+  },
+  "autoApplyLabel": {
+    "message": "Käytä automaattisesti täällä"
+  },
+  "autoApplyTitle": {
+    "message": "Käytä tallennettuja asetuksia automaattisesti tällä verkkotunnuksella"
+  },
+  "clearSitesBtn": {
+    "message": "Tyhjennä tallennetut sivustot"
+  },
+  "clearSitesConfirm": {
+    "message": "Tyhjennä?"
+  },
+  "clearSitesDone": {
+    "message": "Tyhjennetty!"
+  },
+  "bannerRestricted": {
+    "message": "Äänensäätö ei ole käytettävissä järjestelmäsivuilla."
+  },
+  "bannerReload": {
+    "message": "Lataa välilehti uudelleen aktivoidaksesi äänensäädön."
+  },
+  "bannerReloadBtn": {
+    "message": "Lataa uudelleen"
+  },
+  "bannerCors": {
+    "message": "Tämän sivun ääni on estetty CORS-rajoituksilla."
+  },
+  "bannerConflict": {
+    "message": "Toinen äänilaajennus hallitsee jo tätä mediaa."
+  },
+  "quickPresetAria": {
+    "message": "Aseta äänenvoimakkuudeksi"
+  },
+  "volumeSliderAria": {
+    "message": "Äänenvoimakkuus"
   }
 }

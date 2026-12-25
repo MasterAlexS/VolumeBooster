@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Екстремни Режим"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Промени језик"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Синхронизовано!"
+  },
+  "autoApplyLabel": {
+    "message": "Аутоматски примени овде"
+  },
+  "autoApplyTitle": {
+    "message": "Аутоматски примени сачувана подешавања на овом домену"
+  },
+  "clearSitesBtn": {
+    "message": "Обриши сачуване сајтове"
+  },
+  "clearSitesConfirm": {
+    "message": "Обрисати?"
+  },
+  "clearSitesDone": {
+    "message": "Обрисано!"
+  },
+  "bannerRestricted": {
+    "message": "Контрола звука није доступна на системским страницама."
+  },
+  "bannerReload": {
+    "message": "Освежите ову картицу да бисте активирали контролу звука."
+  },
+  "bannerReloadBtn": {
+    "message": "Освежи"
+  },
+  "bannerCors": {
+    "message": "Звук је блокиран због CORS ограничења."
+  },
+  "bannerConflict": {
+    "message": "Други додатак већ контролише овај медиј."
+  },
+  "quickPresetAria": {
+    "message": "Постави јачину на"
+  },
+  "volumeSliderAria": {
+    "message": "Ниво јачине"
   }
 }

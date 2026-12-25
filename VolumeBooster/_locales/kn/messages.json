@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "ಎಕ್ಸ್ಟ್ರೀಮ್ ಮೋಡ್"
   },
-  "resetBtnTitle": {
-    "message": "100% ಗೆ ಹೊಂದಿಸಿ"
-  },
   "langSelectTitle": {
     "message": "ಭಾಷೆ ಬದಲಾಯಿಸಿ"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ ಸಿಂಕ್ ಆಗಿದೆ!"
+  },
+  "autoApplyLabel": {
+    "message": "ಈ ಸೈಟ್‌ನಲ್ಲಿ ಸ್ವಯಂ-ಅನ್ವಯಿಸಿ"
+  },
+  "autoApplyTitle": {
+    "message": "ಈ ಡೊಮೇನ್‌ನಲ್ಲಿ ಉಳಿಸಿದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಸ್ವಯಂ-ಅನ್ವಯಿಸಿ"
+  },
+  "clearSitesBtn": {
+    "message": "ಉಳಿಸಿದ ಸೈಟ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ"
+  },
+  "clearSitesConfirm": {
+    "message": "ತೆರವು?"
+  },
+  "clearSitesDone": {
+    "message": "ತೆರವುಗೊಂಡಿದೆ!"
+  },
+  "bannerRestricted": {
+    "message": "ಸಿಸ್ಟಂ ಪುಟಗಳಲ್ಲಿ ಆಡಿಯೋ ನಿಯಂತ್ರಣ ಲಭ್ಯವಿಲ್ಲ."
+  },
+  "bannerReload": {
+    "message": "ಆಡಿಯೋ ನಿಯಂತ್ರಣ ಸಕ್ರಿಯಗೊಳಿಸಲು ಈ ಟ್ಯಾಬ್ ಮರುಲೋಡ್ ಮಾಡಿ."
+  },
+  "bannerReloadBtn": {
+    "message": "ಮರುಲೋಡ್"
+  },
+  "bannerCors": {
+    "message": "CORS ನಿರ್ಬಂಧಗಳಿಂದ ಈ ಪುಟದ ಆಡಿಯೋ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ."
+  },
+  "bannerConflict": {
+    "message": "ಮತ್ತೊಂದು ಆಡಿಯೋ ವಿಸ್ತರಣೆ ಈಗಾಗಲೇ ಈ ಮಾಧ್ಯಮವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತಿದೆ."
+  },
+  "quickPresetAria": {
+    "message": "ವಾಲ್ಯೂಮ್ ಹೊಂದಿಸಿ"
+  },
+  "volumeSliderAria": {
+    "message": "ವಾಲ್ಯೂಮ್ ಮಟ್ಟ"
   }
 }

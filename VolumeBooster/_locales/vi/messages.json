@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Chế độ Cực đại"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Đổi ngôn ngữ"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Đã đồng bộ!"
+  },
+  "autoApplyLabel": {
+    "message": "Tự động áp dụng trên trang này"
+  },
+  "autoApplyTitle": {
+    "message": "Tự động áp dụng cài đặt đã lưu khi mở tên miền này"
+  },
+  "clearSitesBtn": {
+    "message": "Xóa trang web đã lưu"
+  },
+  "clearSitesConfirm": {
+    "message": "Xóa?"
+  },
+  "clearSitesDone": {
+    "message": "Đã xóa!"
+  },
+  "bannerRestricted": {
+    "message": "Không thể điều khiển âm thanh trên trang hệ thống."
+  },
+  "bannerReload": {
+    "message": "Tải lại tab này để kích hoạt điều khiển âm thanh."
+  },
+  "bannerReloadBtn": {
+    "message": "Tải lại"
+  },
+  "bannerCors": {
+    "message": "Âm thanh bị chặn bởi hạn chế CORS."
+  },
+  "bannerConflict": {
+    "message": "Một tiện ích âm thanh khác đang điều khiển media này."
+  },
+  "quickPresetAria": {
+    "message": "Đặt âm lượng thành"
+  },
+  "volumeSliderAria": {
+    "message": "Mức âm lượng"
   }
 }

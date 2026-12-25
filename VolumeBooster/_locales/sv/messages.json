@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Växla 1000% Extremt Läge"
   },
-  "resetBtnTitle": {
-    "message": "Ställ in på 100%"
-  },
   "langSelectTitle": {
     "message": "Ändra språk"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Synkroniserad!"
+  },
+  "autoApplyLabel": {
+    "message": "Använd automatiskt här"
+  },
+  "autoApplyTitle": {
+    "message": "Använd sparade inställningar automatiskt på denna domän"
+  },
+  "clearSitesBtn": {
+    "message": "Rensa sparade webbplatser"
+  },
+  "clearSitesConfirm": {
+    "message": "Rensa?"
+  },
+  "clearSitesDone": {
+    "message": "Rensat!"
+  },
+  "bannerRestricted": {
+    "message": "Ljudkontroll är inte tillgänglig på systemsidor."
+  },
+  "bannerReload": {
+    "message": "Ladda om fliken för att aktivera ljudkontroll."
+  },
+  "bannerReloadBtn": {
+    "message": "Ladda om"
+  },
+  "bannerCors": {
+    "message": "Ljudet på den här sidan blockeras av CORS."
+  },
+  "bannerConflict": {
+    "message": "Ett annat ljudtillägg styr redan detta media."
+  },
+  "quickPresetAria": {
+    "message": "Ställ in volym till"
+  },
+  "volumeSliderAria": {
+    "message": "Volymnivå"
   }
 }

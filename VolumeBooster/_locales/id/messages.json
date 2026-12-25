@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Mode Ekstrem"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Ubah Bahasa"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Disinkronkan!"
+  },
+  "autoApplyLabel": {
+    "message": "Terapkan otomatis di situs ini"
+  },
+  "autoApplyTitle": {
+    "message": "Terapkan pengaturan tersimpan secara otomatis di domain ini"
+  },
+  "clearSitesBtn": {
+    "message": "Hapus situs tersimpan"
+  },
+  "clearSitesConfirm": {
+    "message": "Hapus?"
+  },
+  "clearSitesDone": {
+    "message": "Dihapus!"
+  },
+  "bannerRestricted": {
+    "message": "Kontrol audio tidak tersedia di halaman sistem browser."
+  },
+  "bannerReload": {
+    "message": "Muat ulang tab ini untuk mengaktifkan kontrol audio."
+  },
+  "bannerReloadBtn": {
+    "message": "Muat ulang"
+  },
+  "bannerCors": {
+    "message": "Audio di halaman ini diblokir oleh batasan CORS."
+  },
+  "bannerConflict": {
+    "message": "Ekstensi audio lain sudah mengontrol media ini."
+  },
+  "quickPresetAria": {
+    "message": "Atur volume ke"
+  },
+  "volumeSliderAria": {
+    "message": "Level volume"
   }
 }

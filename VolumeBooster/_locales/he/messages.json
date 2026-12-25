@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "מצב אקסטרים"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "שנה שפה"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ מסונכרן!"
+  },
+  "autoApplyLabel": {
+    "message": "החל אוטומטית באתר זה"
+  },
+  "autoApplyTitle": {
+    "message": "החלת הגדרות שמורות אוטומטית בדומיין זה"
+  },
+  "clearSitesBtn": {
+    "message": "נקה אתרים שמורים"
+  },
+  "clearSitesConfirm": {
+    "message": "לנקות?"
+  },
+  "clearSitesDone": {
+    "message": "נוקה!"
+  },
+  "bannerRestricted": {
+    "message": "בקרת שמע אינה זמינה בדפי מערכת."
+  },
+  "bannerReload": {
+    "message": "טען מחדש את הלשונית להפעלת בקרת השמע."
+  },
+  "bannerReloadBtn": {
+    "message": "טען מחדש"
+  },
+  "bannerCors": {
+    "message": "השמע חסום עקב הגבלות CORS."
+  },
+  "bannerConflict": {
+    "message": "תוסף שמע אחר כבר שולט במדיה זו."
+  },
+  "quickPresetAria": {
+    "message": "קבע עוצמה ל-"
+  },
+  "volumeSliderAria": {
+    "message": "עוצמת שמע"
   }
 }

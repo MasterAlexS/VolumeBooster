@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "1000% चरम मोड टॉगल करें"
   },
-  "resetBtnTitle": {
-    "message": "100% पर सेट करें"
-  },
   "langSelectTitle": {
     "message": "भाषा बदलें"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ सिंक हो गया!"
+  },
+  "autoApplyLabel": {
+    "message": "इस साइट पर स्वतः लागू करें"
+  },
+  "autoApplyTitle": {
+    "message": "इस डोमेन पर सहेजी गई सेटिंग्स स्वतः लागू करें"
+  },
+  "clearSitesBtn": {
+    "message": "सहेजी साइटें साफ़ करें"
+  },
+  "clearSitesConfirm": {
+    "message": "साफ़ करें?"
+  },
+  "clearSitesDone": {
+    "message": "साफ़ हो गया!"
+  },
+  "bannerRestricted": {
+    "message": "ब्राउज़र सिस्टम पृष्ठों पर ऑडियो नियंत्रण उपलब्ध नहीं है।"
+  },
+  "bannerReload": {
+    "message": "ऑडियो नियंत्रण सक्रिय करने के लिए यह टैब रीलोड करें।"
+  },
+  "bannerReloadBtn": {
+    "message": "रीलोड करें"
+  },
+  "bannerCors": {
+    "message": "CORS प्रतिबंधों के कारण ऑडियो अवरुद्ध है।"
+  },
+  "bannerConflict": {
+    "message": "एक अन्य ऑडियो एक्सटेंशन पहले से इस मीडिया को नियंत्रित कर रहा है।"
+  },
+  "quickPresetAria": {
+    "message": "वॉल्यूम सेट करें"
+  },
+  "volumeSliderAria": {
+    "message": "वॉल्यूम स्तर"
   }
 }

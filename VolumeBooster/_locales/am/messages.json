@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "1000% ከፍተኛ ሁነታ ቀይር"
   },
-  "resetBtnTitle": {
-    "message": "ወደ 100% አዘጋጅ"
-  },
   "langSelectTitle": {
     "message": "ቋንቋ ቀይር"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ ተመሳስሏል!"
+  },
+  "autoApplyLabel": {
+    "message": "በዚህ ጣቢያ ላይ በራስ-ሰር ተግብር"
+  },
+  "autoApplyTitle": {
+    "message": "በዚህ ጎራ ላይ የተቀመጡ ቅንብሮችን በራስ-ሰር ተግብር"
+  },
+  "clearSitesBtn": {
+    "message": "የተቀመጡ ጣቢያዎችን አጽዳ"
+  },
+  "clearSitesConfirm": {
+    "message": "አጽዳ?"
+  },
+  "clearSitesDone": {
+    "message": "ጸድቷል!"
+  },
+  "bannerRestricted": {
+    "message": "በስርዓት ገጾች ላይ የድምጽ ቁጥጥር አይገኝም።"
+  },
+  "bannerReload": {
+    "message": "የድምጽ ቁጥጥርን ለማንቃት ይህን ትር እንደገና ይጫኑ።"
+  },
+  "bannerReloadBtn": {
+    "message": "ዳግም ጫን"
+  },
+  "bannerCors": {
+    "message": "በዚህ ገጽ ላይ ያለው ድምጽ በCORS ታግዷል።"
+  },
+  "bannerConflict": {
+    "message": "ሌላ የድምጽ ቅጥያ ይህን ሚዲያ እየተቆጣጠረ ነው።"
+  },
+  "quickPresetAria": {
+    "message": "ድምጽን ወደዚህ አዘጋጅ"
+  },
+  "volumeSliderAria": {
+    "message": "የድምጽ መጠን"
   }
 }

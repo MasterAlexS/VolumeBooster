@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Εναλλαγή Ακραίας Λειτουργίας 1000%"
   },
-  "resetBtnTitle": {
-    "message": "Ορισμός σε 100%"
-  },
   "langSelectTitle": {
     "message": "Αλλαγή Γλώσσας"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Συγχρονίστηκε!"
+  },
+  "autoApplyLabel": {
+    "message": "Αυτόματη εφαρμογή εδώ"
+  },
+  "autoApplyTitle": {
+    "message": "Αυτόματη εφαρμογή αποθηκευμένων ρυθμίσεων σε αυτόν τον τομέα"
+  },
+  "clearSitesBtn": {
+    "message": "Εκκαθάριση ιστότοπων"
+  },
+  "clearSitesConfirm": {
+    "message": "Εκκαθάριση;"
+  },
+  "clearSitesDone": {
+    "message": "Εκκαθαρίστηκε!"
+  },
+  "bannerRestricted": {
+    "message": "Ο έλεγχος ήχου δεν είναι διαθέσιμος σε σελίδες συστήματος."
+  },
+  "bannerReload": {
+    "message": "Επαναφορτώστε την καρτέλα για ενεργοποίηση."
+  },
+  "bannerReloadBtn": {
+    "message": "Επαναφόρτωση"
+  },
+  "bannerCors": {
+    "message": "Ο ήχος αποκλείστηκε λόγω περιορισμών CORS."
+  },
+  "bannerConflict": {
+    "message": "Μια άλλη επέκταση ήχου ελέγχει ήδη αυτό το μέσο."
+  },
+  "quickPresetAria": {
+    "message": "Ορισμός έντασης σε"
+  },
+  "volumeSliderAria": {
+    "message": "Επίπεδο έντασης"
   }
 }

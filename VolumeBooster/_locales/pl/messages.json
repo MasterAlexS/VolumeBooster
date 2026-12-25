@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Przełącz Tryb Ekstremalny 1000%"
   },
-  "resetBtnTitle": {
-    "message": "Ustaw na 100%"
-  },
   "langSelectTitle": {
     "message": "Zmień język"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Zsynchronizowano!"
+  },
+  "autoApplyLabel": {
+    "message": "Zastosuj auto na tej stronie"
+  },
+  "autoApplyTitle": {
+    "message": "Automatycznie stosuj zapisane ustawienia w tej domenie"
+  },
+  "clearSitesBtn": {
+    "message": "Wyczyść zapisane strony"
+  },
+  "clearSitesConfirm": {
+    "message": "Wyczyścić?"
+  },
+  "clearSitesDone": {
+    "message": "Wyczyszczono!"
+  },
+  "bannerRestricted": {
+    "message": "Kontrola dźwięku niedostępna na stronach systemowych."
+  },
+  "bannerReload": {
+    "message": "Odśwież kartę, aby włączyć kontrolę dźwięku."
+  },
+  "bannerReloadBtn": {
+    "message": "Odśwież"
+  },
+  "bannerCors": {
+    "message": "Dźwięk zablokowany przez ograniczenia CORS."
+  },
+  "bannerConflict": {
+    "message": "Inne rozszerzenie audio kontroluje już te multimedia."
+  },
+  "quickPresetAria": {
+    "message": "Ustaw głośność na"
+  },
+  "volumeSliderAria": {
+    "message": "Poziom głośności"
   }
 }

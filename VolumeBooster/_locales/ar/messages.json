@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "تبديل الوضع المتطرف 1000٪"
   },
-  "resetBtnTitle": {
-    "message": "تعيين إلى 100٪"
-  },
   "langSelectTitle": {
     "message": "تغيير اللغة"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ تمت المزامنة!"
+  },
+  "autoApplyLabel": {
+    "message": "تطبيق تلقائي على هذا الموقع"
+  },
+  "autoApplyTitle": {
+    "message": "تطبيق الإعدادات المحفوظة تلقائيًا على هذا النطاق"
+  },
+  "clearSitesBtn": {
+    "message": "مسح المواقع المحفوظة"
+  },
+  "clearSitesConfirm": {
+    "message": "مسح؟"
+  },
+  "clearSitesDone": {
+    "message": "تم!"
+  },
+  "bannerRestricted": {
+    "message": "التحكم بالصوت غير متاح في صفحات النظام."
+  },
+  "bannerReload": {
+    "message": "أعد تحميل هذه التبويبة لتفعيل التحكم بالصوت."
+  },
+  "bannerReloadBtn": {
+    "message": "تحديث"
+  },
+  "bannerCors": {
+    "message": "الصوت محظور بسبب قيود CORS."
+  },
+  "bannerConflict": {
+    "message": "إضافة صوت أخرى تتحكم بهذا الوسيط بالفعل."
+  },
+  "quickPresetAria": {
+    "message": "ضبط الصوت على"
+  },
+  "volumeSliderAria": {
+    "message": "مستوى الصوت"
   }
 }

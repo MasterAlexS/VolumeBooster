@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "अत्यंत मोड"
   },
-  "resetBtnTitle": {
-    "message": "100% सेट करा"
-  },
   "langSelectTitle": {
     "message": "भाषा बदला"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ समक्रमित केले!"
+  },
+  "autoApplyLabel": {
+    "message": "या साइटवर स्वयंचलित लागू करा"
+  },
+  "autoApplyTitle": {
+    "message": "या डोमेनवर जतन केलेल्या सेटिंग्ज स्वयंचलित लागू करा"
+  },
+  "clearSitesBtn": {
+    "message": "जतन केलेल्या साइट्स साफ करा"
+  },
+  "clearSitesConfirm": {
+    "message": "साफ करा?"
+  },
+  "clearSitesDone": {
+    "message": "साफ केले!"
+  },
+  "bannerRestricted": {
+    "message": "सिस्टम पृष्ठांवर ऑडिओ नियंत्रण उपलब्ध नाही."
+  },
+  "bannerReload": {
+    "message": "ऑडिओ नियंत्रण सक्रिय करण्यासाठी हा टॅब रीलोड करा."
+  },
+  "bannerReloadBtn": {
+    "message": "रीलोड करा"
+  },
+  "bannerCors": {
+    "message": "CORS निर्बंधांमुळे या पृष्ठावरील ऑडिओ ब्लॉक केला आहे."
+  },
+  "bannerConflict": {
+    "message": "दुसरे ऑडिओ एक्स्टेंशन आधीच हा मीडिया नियंत्रित करत आहे."
+  },
+  "quickPresetAria": {
+    "message": "व्हॉल्यूम सेट करा"
+  },
+  "volumeSliderAria": {
+    "message": "व्हॉल्यूम पातळी"
   }
 }

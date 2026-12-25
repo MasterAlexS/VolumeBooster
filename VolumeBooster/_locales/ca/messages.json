@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Mode Extrem"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Canviar d'idioma"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Sincronitzat!"
+  },
+  "autoApplyLabel": {
+    "message": "Aplica automàticament aquí"
+  },
+  "autoApplyTitle": {
+    "message": "Aplica automàticament la configuració desada en aquest domini"
+  },
+  "clearSitesBtn": {
+    "message": "Esborra llocs desats"
+  },
+  "clearSitesConfirm": {
+    "message": "Esborrar?"
+  },
+  "clearSitesDone": {
+    "message": "Esborrat!"
+  },
+  "bannerRestricted": {
+    "message": "El control d'àudio no està disponible en pàgines del sistema."
+  },
+  "bannerReload": {
+    "message": "Torna a carregar aquesta pestanya per activar l'àudio."
+  },
+  "bannerReloadBtn": {
+    "message": "Recarrega"
+  },
+  "bannerCors": {
+    "message": "L'àudio està bloquejat per restriccions CORS."
+  },
+  "bannerConflict": {
+    "message": "Una altra extensió d'àudio ja controla aquest contingut."
+  },
+  "quickPresetAria": {
+    "message": "Defineix el volum a"
+  },
+  "volumeSliderAria": {
+    "message": "Nivell de volum"
   }
 }

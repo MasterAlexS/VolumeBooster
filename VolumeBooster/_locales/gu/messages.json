@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "આત્યંતિક મોડ"
   },
-  "resetBtnTitle": {
-    "message": "100% સેટ કરો"
-  },
   "langSelectTitle": {
     "message": "ભાષા બદલો"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ સમન્વયિત!"
+  },
+  "autoApplyLabel": {
+    "message": "આ સાઇટ પર આપમેળે લાગુ કરો"
+  },
+  "autoApplyTitle": {
+    "message": "આ ડોમેન પર સાચવેલ સેટિંગ્સ આપમેળે લાગુ કરો"
+  },
+  "clearSitesBtn": {
+    "message": "સાચવેલી સાઇટ્સ સાફ કરો"
+  },
+  "clearSitesConfirm": {
+    "message": "સાફ કરીએ?"
+  },
+  "clearSitesDone": {
+    "message": "સાફ થઈ ગયું!"
+  },
+  "bannerRestricted": {
+    "message": "સિસ્ટમ પૃષ્ઠો પર ઑડિયો નિયંત્રણ ઉપલબ્ધ નથી."
+  },
+  "bannerReload": {
+    "message": "ઑડિયો નિયંત્રણ સક્રિય કરવા આ ટૅબ ફરીથી લોડ કરો."
+  },
+  "bannerReloadBtn": {
+    "message": "ફરી લોડ કરો"
+  },
+  "bannerCors": {
+    "message": "CORS પ્રતિબંધોને કારણે ઑડિયો અવરોધિત છે."
+  },
+  "bannerConflict": {
+    "message": "અન્ય ઑડિયો એક્સ્ટેંશન પહેલેથી જ આ મીડિયાને નિયંત્રિત કરે છે."
+  },
+  "quickPresetAria": {
+    "message": "વોલ્યુમ સેટ કરો"
+  },
+  "volumeSliderAria": {
+    "message": "વોલ્યુમ સ્તર"
   }
 }

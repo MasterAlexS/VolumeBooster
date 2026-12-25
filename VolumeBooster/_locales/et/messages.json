@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Ekstreemne režiim"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Muuda keelt"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Sünkroonitud!"
+  },
+  "autoApplyLabel": {
+    "message": "Rakenda sellel saidil automaatselt"
+  },
+  "autoApplyTitle": {
+    "message": "Rakenda salvestatud seaded sellel domeenil automaatselt"
+  },
+  "clearSitesBtn": {
+    "message": "Tühjenda salvestatud saidid"
+  },
+  "clearSitesConfirm": {
+    "message": "Tühjenda?"
+  },
+  "clearSitesDone": {
+    "message": "Tühjendatud!"
+  },
+  "bannerRestricted": {
+    "message": "Helijuhtimine pole süsteemilehtedel saadaval."
+  },
+  "bannerReload": {
+    "message": "Laadi see vahekaart uuesti heli juhtimiseks."
+  },
+  "bannerReloadBtn": {
+    "message": "Laadi uuesti"
+  },
+  "bannerCors": {
+    "message": "Selle lehe heli on CORS-i tõttu blokeeritud."
+  },
+  "bannerConflict": {
+    "message": "Teine helilaiendus juba juhib seda meediat."
+  },
+  "quickPresetAria": {
+    "message": "Määra helitugevuseks"
+  },
+  "volumeSliderAria": {
+    "message": "Helitugevus"
   }
 }

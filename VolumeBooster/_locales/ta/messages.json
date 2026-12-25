@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "கடுமையான மோட்"
   },
-  "resetBtnTitle": {
-    "message": "100% ஆக அமை"
-  },
   "langSelectTitle": {
     "message": "மொழியை மாற்று"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ ஒத்திசைக்கப்பட்டது!"
+  },
+  "autoApplyLabel": {
+    "message": "இந்தத் தளத்தில் தானாகப் பயன்படுத்து"
+  },
+  "autoApplyTitle": {
+    "message": "இந்த டொமைனில் சேமித்த அமைப்புகளைத் தானாகப் பயன்படுத்து"
+  },
+  "clearSitesBtn": {
+    "message": "சேமித்த தளங்களை அழி"
+  },
+  "clearSitesConfirm": {
+    "message": "அழி?"
+  },
+  "clearSitesDone": {
+    "message": "அழிந்தது!"
+  },
+  "bannerRestricted": {
+    "message": "கணினிப் பக்கங்களில் ஒலிக் கட்டுப்பாடு கிடைக்காது."
+  },
+  "bannerReload": {
+    "message": "ஒலிக் கட்டுப்பாட்டை இயக்க இந்தத் தாவலை மீண்டும் ஏற்றவும்."
+  },
+  "bannerReloadBtn": {
+    "message": "மீண்டும் ஏற்று"
+  },
+  "bannerCors": {
+    "message": "CORS கட்டுப்பாடுகளால் இந்தப் பக்கத்தின் ஒலி தடுக்கப்பட்டுள்ளது."
+  },
+  "bannerConflict": {
+    "message": "மற்றொரு ஒலி நீட்டிப்பு ஏற்கனவே இந்த ஊடகத்தைக் கட்டுப்படுத்துகிறது."
+  },
+  "quickPresetAria": {
+    "message": "ஒலியளவை அமை"
+  },
+  "volumeSliderAria": {
+    "message": "ஒலியளவு நிலை"
   }
 }

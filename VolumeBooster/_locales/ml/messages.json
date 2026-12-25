@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "എക്സ്ട്രീം മോഡ്"
   },
-  "resetBtnTitle": {
-    "message": "100% ആയി സജ്ജീകരിക്കുക"
-  },
   "langSelectTitle": {
     "message": "ഭാഷ മാറ്റുക"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ സമന്വയിപ്പിച്ചു!"
+  },
+  "autoApplyLabel": {
+    "message": "ഈ സൈറ്റിൽ സ്വയം പ്രയോഗിക്കുക"
+  },
+  "autoApplyTitle": {
+    "message": "ഈ ഡൊമെയ്നിൽ സംരക്ഷിച്ച ക്രമീകരണങ്ങൾ സ്വയം പ്രയോഗിക്കുക"
+  },
+  "clearSitesBtn": {
+    "message": "സംരക്ഷിച്ച സൈറ്റുകൾ മായ്ക്കുക"
+  },
+  "clearSitesConfirm": {
+    "message": "മായ്ക്കണോ?"
+  },
+  "clearSitesDone": {
+    "message": "മായ്ച്ചു!"
+  },
+  "bannerRestricted": {
+    "message": "സിസ്റ്റം പേജുകളിൽ ഓഡിയോ നിയന്ത്രണം ലഭ്യമല്ല."
+  },
+  "bannerReload": {
+    "message": "ഓഡിയോ നിയന്ത്രണം സജീവമാക്കാൻ ഈ ടാബ് റീലോഡ് ചെയ്യുക."
+  },
+  "bannerReloadBtn": {
+    "message": "റീലോഡ്"
+  },
+  "bannerCors": {
+    "message": "CORS നിയന്ത്രണങ്ങളാൽ ഈ പേജിലെ ഓഡിയോ തടഞ്ഞിരിക്കുന്നു."
+  },
+  "bannerConflict": {
+    "message": "മറ്റൊരു ഓഡിയോ എക്സ്റ്റൻഷൻ ഇതിനകം ഈ മീഡിയ നിയന്ത്രിക്കുന്നു."
+  },
+  "quickPresetAria": {
+    "message": "വോളിയം സജ്ജമാക്കുക"
+  },
+  "volumeSliderAria": {
+    "message": "വോളിയം നില"
   }
 }

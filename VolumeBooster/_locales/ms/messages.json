@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Mod Ekstrem"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Tukar Bahasa"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Disegerakkan!"
+  },
+  "autoApplyLabel": {
+    "message": "Guna auto di laman ini"
+  },
+  "autoApplyTitle": {
+    "message": "Guna tetapan disimpan secara automatik pada domain ini"
+  },
+  "clearSitesBtn": {
+    "message": "Kosongkan laman disimpan"
+  },
+  "clearSitesConfirm": {
+    "message": "Kosongkan?"
+  },
+  "clearSitesDone": {
+    "message": "Dikosongkan!"
+  },
+  "bannerRestricted": {
+    "message": "Kawalan audio tidak tersedia pada halaman sistem."
+  },
+  "bannerReload": {
+    "message": "Muat semula tab ini untuk mengaktifkan kawalan audio."
+  },
+  "bannerReloadBtn": {
+    "message": "Muat semula"
+  },
+  "bannerCors": {
+    "message": "Audio disekat oleh sekatan CORS."
+  },
+  "bannerConflict": {
+    "message": "Sambungan audio lain sudah mengawal media ini."
+  },
+  "quickPresetAria": {
+    "message": "Tetapkan kelantangan ke"
+  },
+  "volumeSliderAria": {
+    "message": "Tahap kelantangan"
   }
 }

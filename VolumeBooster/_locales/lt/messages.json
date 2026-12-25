@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Ekstremalus režimas"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Pakeisti kalbą"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Sinchronizuota!"
+  },
+  "autoApplyLabel": {
+    "message": "Taikyti automatiškai čia"
+  },
+  "autoApplyTitle": {
+    "message": "Automatiškai taikyti išsaugotus nustatymus šiame domene"
+  },
+  "clearSitesBtn": {
+    "message": "Išvalyti išsaugotas svetaines"
+  },
+  "clearSitesConfirm": {
+    "message": "Išvalyti?"
+  },
+  "clearSitesDone": {
+    "message": "Išvalyta!"
+  },
+  "bannerRestricted": {
+    "message": "Garso valdymas negalimas sistemos puslapiuose."
+  },
+  "bannerReload": {
+    "message": "Įkelkite šį skirtuką iš naujo garso valdymui."
+  },
+  "bannerReloadBtn": {
+    "message": "Įkelti iš naujo"
+  },
+  "bannerCors": {
+    "message": "Šio puslapio garsas užblokuotas dėl CORS apribojimų."
+  },
+  "bannerConflict": {
+    "message": "Kitas garso plėtinys jau valdo šią mediją."
+  },
+  "quickPresetAria": {
+    "message": "Nustatyti garsumą į"
+  },
+  "volumeSliderAria": {
+    "message": "Garsumo lygis"
   }
 }

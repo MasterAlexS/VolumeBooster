@@ -18,13 +18,15 @@ A powerful, lightweight, and strictly privacy-focused volume booster extension f
 * **Two Boosting Modes:**
     * 🟢 **Standard Mode:** Boost up to **600%** (Safe, high-quality amplification).
     * 🔴 **Extreme Mode:** Unlock the limit up to **1000%** for those ultra-quiet videos.
-* **Smart Tab Isolation & Passive Memory:** Each tab operates completely independently to prevent unwanted volume blasts when browsing. However, the extension remembers the last volume you used on specific websites (e.g., youtube.com), allowing you to quickly restore it with the handy **"Apply Last"** button.
+* **Smart Tab Isolation & Passive Memory:** Each tab operates completely independently to prevent unwanted volume blasts when browsing (and automatically resets when navigating to a different domain in the same tab). However, the extension remembers the last volume you used on specific websites (e.g., youtube.com), allowing you to quickly restore it with the handy **"Apply Last"** button, opt into **"Auto-apply on this site"**, or wipe all saved site entries anytime with **"Clear saved sites"**.
+* **Quick Presets & Precision Controls:** Instant volume preset buttons (`0%`, `100%`, `200%`, `400%`) with active highlighting, mouse-wheel adjustment, and double-click to reset back to `100%`.
 * **Sync All Tabs:** Have multiple tabs of the same website open? Change the volume on one tab and click **"Sync All Tabs"** to instantly apply that exact volume to all other tabs on the same domain.
-* **Iframe Support:** Seamlessly boosts audio for embedded video players (e.g., YouTube videos embedded on third-party blogs or news sites).
-* **Smart Audio Radar (CPU Optimized):** Automatically detects new videos dynamically loaded on the page. When the boost is disabled, the radar completely shuts down to ensure **0% CPU usage**.
-* **Dynamic UI:**
+* **Iframe & Shadow DOM Support:** Seamlessly boosts audio for embedded video players (e.g., YouTube videos embedded on third-party blogs or news sites) as well as players inside open Shadow DOM components.
+* **Smart Audio Radar (CPU Optimized):** Automatically detects new videos dynamically loaded on the page. When the boost is disabled, the DOM observer and capture listeners shut down and gain returns smoothly to `100%` (note: already-hooked media elements stay connected through the Web Audio `AudioContext` until page reload per Web Audio API rules).
+* **Dynamic UI & RTL Support:**
     * **Glow Effect:** Visual feedback through a glowing percentage indicator that changes color based on the boost level.
-    * **Theme Support:** Manual toggle for **Dark Mode** (Default) and **Light Mode**, saved to your preferences.
+    * **Theme & RTL Support:** Manual toggle for **Dark Mode** (Default) and **Light Mode**, plus full RTL layout support for Arabic, Hebrew, and Persian.
+* **Smart Status Banners:** Clear inline notices for browser-restricted pages, audio conflicts, cross-origin (CORS) media, and one-click tab reload recovery.
 * **Cross-Browser Native (Big 3 Engines):** Engineered and tested to look and perform identically across all three major browser engines: **Blink** (Chrome, Edge, Brave, Opera, Vivaldi), **Gecko** (Firefox, LibreWolf, Zen, Waterfox), and **WebKit** (Safari, Orion Browser, GNOME Web / Epiphany).
 * **Privacy First:** No tracking, no data collection, and no external server calls. See our [Privacy Policy](PRIVACY.md) for full details.
 
@@ -56,6 +58,7 @@ Because this extension is cross-browser compatible, you can install it manually 
 
 To provide reliable audio boosting while maintaining strict privacy, this extension requires only the absolute minimum permissions:
 * **`activeTab`**: To identify the specific tab you want to boost when you open the popup and read the domain name for saving preferences locally.
+* **`scripting`**: To inject the audio script on demand into already-open tabs when you open the popup right after installing or updating the extension.
 * **`storage`**: To remember your language, theme preference, and volume settings across sessions locally on your machine.
 * **Host Permission (`<all_urls>`)**: Strictly used to inject the audio processing script into the webpage (and its iframes) so it can locate and amplify the `<video>` or `<audio>` elements.
 

@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Ekstremni način"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Promijeni jezik"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Sinkronizirano!"
+  },
+  "autoApplyLabel": {
+    "message": "Automatski primijeni ovdje"
+  },
+  "autoApplyTitle": {
+    "message": "Automatski primijeni spremljene postavke na ovoj domeni"
+  },
+  "clearSitesBtn": {
+    "message": "Obriši spremljene stranice"
+  },
+  "clearSitesConfirm": {
+    "message": "Obrisati?"
+  },
+  "clearSitesDone": {
+    "message": "Obrisano!"
+  },
+  "bannerRestricted": {
+    "message": "Kontrola zvuka nije dostupna na stranicama sustava."
+  },
+  "bannerReload": {
+    "message": "Ponovno učitajte karticu za aktivaciju zvuka."
+  },
+  "bannerReloadBtn": {
+    "message": "Ponovno učitaj"
+  },
+  "bannerCors": {
+    "message": "Zvuk je blokiran zbog CORS ograničenja."
+  },
+  "bannerConflict": {
+    "message": "Drugo proširenje za zvuk već upravlja ovim medijem."
+  },
+  "quickPresetAria": {
+    "message": "Postavi glasnoću na"
+  },
+  "volumeSliderAria": {
+    "message": "Razina glasnoće"
   }
 }

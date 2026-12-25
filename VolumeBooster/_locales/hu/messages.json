@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Extrém mód"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Nyelv megváltoztatása"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Szinkronizálva!"
+  },
+  "autoApplyLabel": {
+    "message": "Automatikus alkalmazás itt"
+  },
+  "autoApplyTitle": {
+    "message": "Mentett beállítások automatikus alkalmazása ezen a domainen"
+  },
+  "clearSitesBtn": {
+    "message": "Mentett oldalak törlése"
+  },
+  "clearSitesConfirm": {
+    "message": "Törlés?"
+  },
+  "clearSitesDone": {
+    "message": "Törölve!"
+  },
+  "bannerRestricted": {
+    "message": "A hangvezérlés nem érhető el a rendszeroldalakon."
+  },
+  "bannerReload": {
+    "message": "Töltse újra ezt a lapot a hangvezérlés aktiválásához."
+  },
+  "bannerReloadBtn": {
+    "message": "Újratöltés"
+  },
+  "bannerCors": {
+    "message": "Az oldal hangját CORS-korlátozások blokkolják."
+  },
+  "bannerConflict": {
+    "message": "Egy másik hangbővítmény már vezérli ezt a médiát."
+  },
+  "quickPresetAria": {
+    "message": "Hangerő beállítása:"
+  },
+  "volumeSliderAria": {
+    "message": "Hangerőszint"
   }
 }

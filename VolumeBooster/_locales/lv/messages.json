@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Ekstrēmais režīms"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Mainīt valodu"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Sinhronizēts!"
+  },
+  "autoApplyLabel": {
+    "message": "Lietot automātiski šeit"
+  },
+  "autoApplyTitle": {
+    "message": "Automātiski lietot saglabātos iestatījumus šajā domēnā"
+  },
+  "clearSitesBtn": {
+    "message": "Notīrīt saglabātās vietnes"
+  },
+  "clearSitesConfirm": {
+    "message": "Notīrīt?"
+  },
+  "clearSitesDone": {
+    "message": "Notīrīts!"
+  },
+  "bannerRestricted": {
+    "message": "Skaņas vadība nav pieejama sistēmas lapās."
+  },
+  "bannerReload": {
+    "message": "Pārlādējiet šo cilni, lai aktivizētu skaņas vadību."
+  },
+  "bannerReloadBtn": {
+    "message": "Pārlādēt"
+  },
+  "bannerCors": {
+    "message": "Skaņu bloķē CORS ierobežojumi."
+  },
+  "bannerConflict": {
+    "message": "Cits skaņas paplašinājums jau kontrolē šo mediju."
+  },
+  "quickPresetAria": {
+    "message": "Iestatīt skaļumu uz"
+  },
+  "volumeSliderAria": {
+    "message": "Skaļuma līmenis"
   }
 }

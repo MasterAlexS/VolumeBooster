@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Přepnout 1000% Extrémní Režim"
   },
-  "resetBtnTitle": {
-    "message": "Nastavit na 100%"
-  },
   "langSelectTitle": {
     "message": "Změnit jazyk"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Synchronizováno!"
+  },
+  "autoApplyLabel": {
+    "message": "Použít automaticky na webu"
+  },
+  "autoApplyTitle": {
+    "message": "Automaticky použít uložená nastavení na této doméně"
+  },
+  "clearSitesBtn": {
+    "message": "Vymazat uložené weby"
+  },
+  "clearSitesConfirm": {
+    "message": "Vymazat?"
+  },
+  "clearSitesDone": {
+    "message": "Vymazáno!"
+  },
+  "bannerRestricted": {
+    "message": "Ovládání zvuku není dostupné na systémových stránkách."
+  },
+  "bannerReload": {
+    "message": "Obnovte tuto kartu pro aktivaci ovládání zvuku."
+  },
+  "bannerReloadBtn": {
+    "message": "Obnovit"
+  },
+  "bannerCors": {
+    "message": "Zvuk na stránce je blokován omezeními CORS."
+  },
+  "bannerConflict": {
+    "message": "Jiný doplněk již toto médium ovládá."
+  },
+  "quickPresetAria": {
+    "message": "Nastavit hlasitost na"
+  },
+  "volumeSliderAria": {
+    "message": "Úroveň hlasitosti"
   }
 }

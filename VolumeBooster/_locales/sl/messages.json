@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Ekstremni način"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Spremeni jezik"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Sinhronizirano!"
+  },
+  "autoApplyLabel": {
+    "message": "Samodejno uporabi tukaj"
+  },
+  "autoApplyTitle": {
+    "message": "Samodejno uporabi shranjene nastavitve na tej domeni"
+  },
+  "clearSitesBtn": {
+    "message": "Počisti shranjene strani"
+  },
+  "clearSitesConfirm": {
+    "message": "Počisti?"
+  },
+  "clearSitesDone": {
+    "message": "Počiščeno!"
+  },
+  "bannerRestricted": {
+    "message": "Nadzor zvoka ni na voljo na sistemskih straneh."
+  },
+  "bannerReload": {
+    "message": "Osvežite ta zavihek za aktivacijo nadzora zvoka."
+  },
+  "bannerReloadBtn": {
+    "message": "Osveži"
+  },
+  "bannerCors": {
+    "message": "Zvok je blokiran zaradi omejitev CORS."
+  },
+  "bannerConflict": {
+    "message": "Druga razširitev že nadzira ta medij."
+  },
+  "quickPresetAria": {
+    "message": "Nastavi glasnost na"
+  },
+  "volumeSliderAria": {
+    "message": "Raven glasnosti"
   }
 }

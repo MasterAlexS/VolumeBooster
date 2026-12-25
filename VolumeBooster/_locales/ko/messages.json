@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "1000% 극한 모드 전환"
   },
-  "resetBtnTitle": {
-    "message": "100%로 설정"
-  },
   "langSelectTitle": {
     "message": "언어 변경"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ 동기화됨!"
+  },
+  "autoApplyLabel": {
+    "message": "이 사이트에 자동 적용"
+  },
+  "autoApplyTitle": {
+    "message": "이 도메인을 열 때 저장된 설정을 자동으로 적용합니다"
+  },
+  "clearSitesBtn": {
+    "message": "저장된 사이트 지우기"
+  },
+  "clearSitesConfirm": {
+    "message": "지울까요?"
+  },
+  "clearSitesDone": {
+    "message": "지워짐!"
+  },
+  "bannerRestricted": {
+    "message": "브라우저 시스템 페이지에서는 오디오 제어를 사용할 수 없습니다."
+  },
+  "bannerReload": {
+    "message": "오디오 제어를 활성화하려면 이 탭을 새로고침하세요."
+  },
+  "bannerReloadBtn": {
+    "message": "새로고침"
+  },
+  "bannerCors": {
+    "message": "이 페이지의 오디오는 CORS 제한으로 차단되었습니다."
+  },
+  "bannerConflict": {
+    "message": "다른 오디오 확장 프로그램이 이미 이 미디어를 제어 중입니다."
+  },
+  "quickPresetAria": {
+    "message": "볼륨 설정"
+  },
+  "volumeSliderAria": {
+    "message": "볼륨 수준"
   }
 }

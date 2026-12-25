@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Toggle 1000% Extreme Mode"
   },
-  "resetBtnTitle": {
-    "message": "Set to 100%"
-  },
   "langSelectTitle": {
     "message": "Change Language"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Synced!"
+  },
+  "autoApplyLabel": {
+    "message": "Auto-apply on this site"
+  },
+  "autoApplyTitle": {
+    "message": "Automatically apply saved settings when opening pages on this domain"
+  },
+  "clearSitesBtn": {
+    "message": "Clear saved sites"
+  },
+  "clearSitesConfirm": {
+    "message": "Clear?"
+  },
+  "clearSitesDone": {
+    "message": "Cleared!"
+  },
+  "bannerRestricted": {
+    "message": "Audio control is unavailable on browser system pages."
+  },
+  "bannerReload": {
+    "message": "Reload this tab to activate audio control."
+  },
+  "bannerReloadBtn": {
+    "message": "Reload"
+  },
+  "bannerCors": {
+    "message": "Audio on this page is blocked by cross-origin (CORS) restrictions."
+  },
+  "bannerConflict": {
+    "message": "Another audio extension is already controlling this media."
+  },
+  "quickPresetAria": {
+    "message": "Set volume to"
+  },
+  "volumeSliderAria": {
+    "message": "Volume level"
   }
 }

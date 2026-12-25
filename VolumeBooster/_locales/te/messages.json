@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "తీవ్రమైన మోడ్"
   },
-  "resetBtnTitle": {
-    "message": "100% సెట్ చేయండి"
-  },
   "langSelectTitle": {
     "message": "భాషను మార్చండి"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ సింక్ చేయబడింది!"
+  },
+  "autoApplyLabel": {
+    "message": "ఈ సైట్‌లో స్వయంచాలకంగా వర్తింపజేయి"
+  },
+  "autoApplyTitle": {
+    "message": "ఈ డొమైన్‌లో సేవ్ చేసిన సెట్టింగ్‌లను స్వయంచాలకంగా వర్తింపజేయి"
+  },
+  "clearSitesBtn": {
+    "message": "సేవ్ చేసిన సైట్‌లను క్లియర్ చేయి"
+  },
+  "clearSitesConfirm": {
+    "message": "క్లియర్?"
+  },
+  "clearSitesDone": {
+    "message": "క్లియర్ అయింది!"
+  },
+  "bannerRestricted": {
+    "message": "సిస్టమ్ పేజీలలో ఆడియో నియంత్రణ అందుబాటులో లేదు."
+  },
+  "bannerReload": {
+    "message": "ఆడియో నియంత్రణను సక్రియం చేయడానికి ఈ ట్యాబ్‌ను రీలోడ్ చేయండి."
+  },
+  "bannerReloadBtn": {
+    "message": "రీలోడ్"
+  },
+  "bannerCors": {
+    "message": "CORS పరిమితుల వల్ల ఈ పేజీలోని ఆడియో బ్లాక్ చేయబడింది."
+  },
+  "bannerConflict": {
+    "message": "మరొక ఆడియో పొడిగింపు ఇప్పటికే ఈ మీడియాను నియంత్రిస్తోంది."
+  },
+  "quickPresetAria": {
+    "message": "వాల్యూమ్‌ను దీనికి సెట్ చేయి"
+  },
+  "volumeSliderAria": {
+    "message": "వాల్యూమ్ స్థాయి"
   }
 }

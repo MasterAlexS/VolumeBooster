@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "%1000 Ekstrem Mod"
   },
-  "resetBtnTitle": {
-    "message": "%100 Ayarla"
-  },
   "langSelectTitle": {
     "message": "Dili Değiştir"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Senkronize edildi!"
+  },
+  "autoApplyLabel": {
+    "message": "Bu sitede otomatik uygula"
+  },
+  "autoApplyTitle": {
+    "message": "Bu alan adında kayıtlı ayarları otomatik uygula"
+  },
+  "clearSitesBtn": {
+    "message": "Kayıtlı siteleri temizle"
+  },
+  "clearSitesConfirm": {
+    "message": "Temizle?"
+  },
+  "clearSitesDone": {
+    "message": "Temizlendi!"
+  },
+  "bannerRestricted": {
+    "message": "Sistem sayfalarında ses kontrolü kullanılamaz."
+  },
+  "bannerReload": {
+    "message": "Ses kontrolünü etkinleştirmek için sekmeyi yenileyin."
+  },
+  "bannerReloadBtn": {
+    "message": "Yenile"
+  },
+  "bannerCors": {
+    "message": "Bu sayfadaki ses CORS kısıtlamalarıyla engellendi."
+  },
+  "bannerConflict": {
+    "message": "Başka bir ses uzantısı bu medyayı zaten kontrol ediyor."
+  },
+  "quickPresetAria": {
+    "message": "Ses seviyesini ayarla"
+  },
+  "volumeSliderAria": {
+    "message": "Ses seviyesi"
   }
 }

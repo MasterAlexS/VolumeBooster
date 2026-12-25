@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Ekstrem modus"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Change Language"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Synkronisert!"
+  },
+  "autoApplyLabel": {
+    "message": "Bruk automatisk på dette nettstedet"
+  },
+  "autoApplyTitle": {
+    "message": "Bruk lagrede innstillinger automatisk på dette domenet"
+  },
+  "clearSitesBtn": {
+    "message": "Tøm lagrede nettsteder"
+  },
+  "clearSitesConfirm": {
+    "message": "Tømme?"
+  },
+  "clearSitesDone": {
+    "message": "Tømt!"
+  },
+  "bannerRestricted": {
+    "message": "Lydkontroll er utilgjengelig på systemsider."
+  },
+  "bannerReload": {
+    "message": "Last inn denne fanen på nytt for å aktivere lydkontroll."
+  },
+  "bannerReloadBtn": {
+    "message": "Last på nytt"
+  },
+  "bannerCors": {
+    "message": "Lyden på denne siden er blokkert av CORS."
+  },
+  "bannerConflict": {
+    "message": "En annen lydutvidelse styrer allerede dette mediet."
+  },
+  "quickPresetAria": {
+    "message": "Sett volum til"
+  },
+  "volumeSliderAria": {
+    "message": "Volumnivå"
   }
 }

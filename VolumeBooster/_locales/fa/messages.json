@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "حالت شدید"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "تغییر زبان"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ همگام‌سازی شد!"
+  },
+  "autoApplyLabel": {
+    "message": "اعمال خودکار در این سایت"
+  },
+  "autoApplyTitle": {
+    "message": "اعمال خودکار تنظیمات ذخیره‌شده در این دامنه"
+  },
+  "clearSitesBtn": {
+    "message": "پاک کردن سایت‌های ذخیره شده"
+  },
+  "clearSitesConfirm": {
+    "message": "پاک شود؟"
+  },
+  "clearSitesDone": {
+    "message": "پاک شد!"
+  },
+  "bannerRestricted": {
+    "message": "کنترل صدا در صفحات سیستمی در دسترس نیست."
+  },
+  "bannerReload": {
+    "message": "برای فعال‌سازی کنترل صدا این زبانه را بارگیری مجدد کنید."
+  },
+  "bannerReloadBtn": {
+    "message": "بارگیری مجدد"
+  },
+  "bannerCors": {
+    "message": "صدا به دلیل محدودیت CORS مسدود شده است."
+  },
+  "bannerConflict": {
+    "message": "افزونه صوتی دیگری در حال کنترل این رسانه است."
+  },
+  "quickPresetAria": {
+    "message": "تنظیم صدا روی"
+  },
+  "volumeSliderAria": {
+    "message": "سطح صدا"
   }
 }

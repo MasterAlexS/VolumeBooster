@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "开启/关闭 1000% 极限模式"
   },
-  "resetBtnTitle": {
-    "message": "设置为 100%"
-  },
   "langSelectTitle": {
     "message": "更改語言"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ 已同步！"
+  },
+  "autoApplyLabel": {
+    "message": "在此網站自動套用"
+  },
+  "autoApplyTitle": {
+    "message": "開啟此網域頁面時自動套用已儲存的設定"
+  },
+  "clearSitesBtn": {
+    "message": "清除已儲存網站"
+  },
+  "clearSitesConfirm": {
+    "message": "清除？"
+  },
+  "clearSitesDone": {
+    "message": "已清除！"
+  },
+  "bannerRestricted": {
+    "message": "瀏覽器系統頁面無法使用音訊控制。"
+  },
+  "bannerReload": {
+    "message": "請重新載入此分頁以啟用音訊控制。"
+  },
+  "bannerReloadBtn": {
+    "message": "重新載入"
+  },
+  "bannerCors": {
+    "message": "此頁面的音訊受跨來源 (CORS) 限制無法處理。"
+  },
+  "bannerConflict": {
+    "message": "另一個音訊擴充功能正在控制此媒體。"
+  },
+  "quickPresetAria": {
+    "message": "將音量設為"
+  },
+  "volumeSliderAria": {
+    "message": "音量大小"
   }
 }

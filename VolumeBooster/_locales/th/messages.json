@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "โหมดสุดขีด"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "เปลี่ยนภาษา"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ ซิงค์แล้ว!"
+  },
+  "autoApplyLabel": {
+    "message": "ใช้โดยอัตโนมัติในเว็บนี้"
+  },
+  "autoApplyTitle": {
+    "message": "ใช้การตั้งค่าที่บันทึกไว้อัตโนมัติเมื่อเปิดหน้าในโดเมนนี้"
+  },
+  "clearSitesBtn": {
+    "message": "ล้างเว็บไซต์ที่บันทึกไว้"
+  },
+  "clearSitesConfirm": {
+    "message": "ล้าง?"
+  },
+  "clearSitesDone": {
+    "message": "ล้างแล้ว!"
+  },
+  "bannerRestricted": {
+    "message": "ไม่สามารถควบคุมเสียงในหน้าระบบได้"
+  },
+  "bannerReload": {
+    "message": "โหลดแท็บนี้ซ้ำเพื่อเปิดใช้งานการควบคุมเสียง"
+  },
+  "bannerReloadBtn": {
+    "message": "โหลดซ้ำ"
+  },
+  "bannerCors": {
+    "message": "เสียงในหน้านี้ถูกบล็อกโดยข้อจำกัด CORS"
+  },
+  "bannerConflict": {
+    "message": "ส่วนขยายเสียงอื่นกำลังควบคุมสื่อนี้อยู่"
+  },
+  "quickPresetAria": {
+    "message": "ตั้งระดับเสียงเป็น"
+  },
+  "volumeSliderAria": {
+    "message": "ระดับเสียง"
   }
 }

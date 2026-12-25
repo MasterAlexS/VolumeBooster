@@ -14,42 +14,60 @@
         <div id="activeTabInfo" class="tab-info" data-i18n="loading">Loading...</div>
       </div>
       <div class="header-controls">
-        <button id="themeToggle" class="icon-btn" data-i18n-title="themeToggleTitle"
-          title="Toggle Light/Dark Mode">🌓</button>
+        <button id="themeToggle" class="icon-btn" data-i18n-title="themeToggleTitle" data-i18n-aria="themeToggleTitle"
+          title="Toggle Light/Dark Mode" aria-label="Toggle Light/Dark Mode">🌓</button>
         <label class="switch" data-i18n-title="boostToggleTitle" title="Toggle Boost ON/OFF">
-          <input type="checkbox" id="masterToggle">
+          <input type="checkbox" id="masterToggle" data-i18n-aria="boostToggleTitle" aria-label="Toggle Boost ON/OFF">
           <span class="slider round"></span>
         </label>
       </div>
     </div>
 
+    <div id="statusBanner" class="status-banner" style="display: none;">
+      <span id="statusBannerText" class="status-banner-text"></span>
+      <button id="statusBannerBtn" class="small-btn" style="display: none;"></button>
+    </div>
+
     <div class="limit-toggle-group">
       <span><span data-i18n="standardMode">Standard</span> (600%)</span>
       <label class="switch small" data-i18n-title="extremeToggleTitle" title="Toggle 1000% Extreme Mode">
-        <input type="checkbox" id="limitToggle">
+        <input type="checkbox" id="limitToggle" data-i18n-aria="extremeToggleTitle" aria-label="Toggle 1000% Extreme Mode">
         <span class="slider round"></span>
       </label>
       <span><span data-i18n="extremeMode">Extreme</span> (1000%)</span>
     </div>
 
-    <div class="slider-wrapper">
+    <div class="slider-wrapper" dir="ltr">
       <div id="volumeValue">100%</div>
-      <input type="range" id="volumeSlider" min="0" max="600" step="10" value="100">
+      <input type="range" id="volumeSlider" min="0" max="600" step="10" value="100" data-i18n-aria="volumeSliderAria" aria-label="Volume level">
+    </div>
+
+    <div class="quick-presets" dir="ltr">
+      <button class="preset-chip" data-vol="0">0%</button>
+      <button class="preset-chip" data-vol="100">100%</button>
+      <button class="preset-chip" data-vol="200">200%</button>
+      <button class="preset-chip" data-vol="400">400%</button>
     </div>
 
     <div class="button-group">
-      <button id="resetBtn" data-i18n-title="resetBtnTitle" title="Set to 100%">100%</button>
       <button id="applyLastBtn"><span data-i18n="applyLastBtn">Apply Last</span>: <span
           id="lastVolText">100%</span></button>
     </div>
 
-    <div style="margin-top: 8px;">
-      <button id="syncDomainBtn" class="lang-select" data-i18n="syncTabsText" data-i18n-title="syncTabsTitle"
-        title="Apply current volume to all tabs on this domain">Sync All Tabs</button>
+    <button id="syncDomainBtn" class="lang-select" data-i18n="syncTabsText" data-i18n-title="syncTabsTitle"
+      title="Apply current volume to all tabs on this domain">Sync All Tabs</button>
+
+    <div class="auto-apply-row" id="autoApplyRow">
+      <span class="auto-apply-label" data-i18n="autoApplyLabel" data-i18n-title="autoApplyTitle" title="Automatically apply saved settings on this domain">Auto-apply on this site</span>
+      <label class="switch small" data-i18n-title="autoApplyTitle" title="Automatically apply saved settings on this domain">
+        <input type="checkbox" id="autoApplyToggle" data-i18n-aria="autoApplyLabel" aria-label="Auto-apply on this site">
+        <span class="slider round"></span>
+      </label>
     </div>
 
-    <div class="footer-controls" style="margin-top: 8px;">
-      <select id="langSelect" class="lang-select" data-i18n-title="langSelectTitle" title="Change Language"></select>
+    <div class="footer-controls">
+      <select id="langSelect" class="lang-select" data-i18n-title="langSelectTitle" data-i18n-aria="langSelectTitle" title="Change Language" aria-label="Change Language"></select>
+      <button id="clearSitesBtn" class="clear-sites-btn" data-i18n-title="clearSitesBtn" data-i18n-aria="clearSitesBtn" title="Clear saved sites" aria-label="Clear saved sites">🗑️</button>
     </div>
   </div>
   <script src="popup.js"></script>

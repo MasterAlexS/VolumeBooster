@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "1000% エクストリームモード"
   },
-  "resetBtnTitle": {
-    "message": "100%に設定"
-  },
   "langSelectTitle": {
     "message": "言語を変更"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ 同期完了！"
+  },
+  "autoApplyLabel": {
+    "message": "このサイトに自動適用"
+  },
+  "autoApplyTitle": {
+    "message": "このドメインを開くときに保存済み設定を自動適用します"
+  },
+  "clearSitesBtn": {
+    "message": "保存済みサイトを削除"
+  },
+  "clearSitesConfirm": {
+    "message": "削除？"
+  },
+  "clearSitesDone": {
+    "message": "削除完了！"
+  },
+  "bannerRestricted": {
+    "message": "ブラウザのシステムページではオーディオ制御を利用できません。"
+  },
+  "bannerReload": {
+    "message": "オーディオ制御を有効にするにはタブを再読み込みしてください。"
+  },
+  "bannerReloadBtn": {
+    "message": "再読み込み"
+  },
+  "bannerCors": {
+    "message": "このページの音声はCORS制限によりブロックされています。"
+  },
+  "bannerConflict": {
+    "message": "別のオーディオ拡張機能がこのメディアを制御しています。"
+  },
+  "quickPresetAria": {
+    "message": "音量を次に設定"
+  },
+  "volumeSliderAria": {
+    "message": "音量レベル"
   }
 }

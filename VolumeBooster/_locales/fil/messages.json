@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Extreme Mode"
   },
-  "resetBtnTitle": {
-    "message": "Itakda sa 100%"
-  },
   "langSelectTitle": {
     "message": "Palitan ang Wika"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Naka-sync!"
+  },
+  "autoApplyLabel": {
+    "message": "Awtomatikong ilapat dito"
+  },
+  "autoApplyTitle": {
+    "message": "Awtomatikong ilapat ang naka-save na setting sa domain na ito"
+  },
+  "clearSitesBtn": {
+    "message": "I-clear ang naka-save na site"
+  },
+  "clearSitesConfirm": {
+    "message": "I-clear?"
+  },
+  "clearSitesDone": {
+    "message": "Na-clear!"
+  },
+  "bannerRestricted": {
+    "message": "Hindi magagamit ang kontrol ng audio sa mga system page."
+  },
+  "bannerReload": {
+    "message": "I-reload ang tab na ito upang ma-activate ang audio control."
+  },
+  "bannerReloadBtn": {
+    "message": "I-reload"
+  },
+  "bannerCors": {
+    "message": "Na-block ng CORS ang audio sa pahinang ito."
+  },
+  "bannerConflict": {
+    "message": "May isa pang audio extension na kumokontrol sa media na ito."
+  },
+  "quickPresetAria": {
+    "message": "Itakda ang volume sa"
+  },
+  "volumeSliderAria": {
+    "message": "Antas ng volume"
   }
 }

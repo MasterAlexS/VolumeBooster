@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "1000% Extreme Modus Schakelen"
   },
-  "resetBtnTitle": {
-    "message": "Instellen op 100%"
-  },
   "langSelectTitle": {
     "message": "Taal wijzigen"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Gesynchroniseerd!"
+  },
+  "autoApplyLabel": {
+    "message": "Automatisch toepassen op deze site"
+  },
+  "autoApplyTitle": {
+    "message": "Opgeslagen instellingen automatisch toepassen op dit domein"
+  },
+  "clearSitesBtn": {
+    "message": "Opgeslagen sites wissen"
+  },
+  "clearSitesConfirm": {
+    "message": "Wissen?"
+  },
+  "clearSitesDone": {
+    "message": "Gewist!"
+  },
+  "bannerRestricted": {
+    "message": "Audiobediening is niet beschikbaar op systeempagina's."
+  },
+  "bannerReload": {
+    "message": "Herlaad dit tabblad om audiobediening te activeren."
+  },
+  "bannerReloadBtn": {
+    "message": "Herladen"
+  },
+  "bannerCors": {
+    "message": "Audio wordt geblokkeerd door CORS-beperkingen."
+  },
+  "bannerConflict": {
+    "message": "Een andere audio-extensie beheert deze media al."
+  },
+  "quickPresetAria": {
+    "message": "Volume instellen op"
+  },
+  "volumeSliderAria": {
+    "message": "Volumeniveau"
   }
 }

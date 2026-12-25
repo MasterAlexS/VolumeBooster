@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Екстремен режим"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Промяна на езика"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Синхронизирано!"
+  },
+  "autoApplyLabel": {
+    "message": "Автоматично за този сайт"
+  },
+  "autoApplyTitle": {
+    "message": "Автоматично прилагане на запазените настройки"
+  },
+  "clearSitesBtn": {
+    "message": "Изчисти запазените сайтове"
+  },
+  "clearSitesConfirm": {
+    "message": "Изчисти?"
+  },
+  "clearSitesDone": {
+    "message": "Готово!"
+  },
+  "bannerRestricted": {
+    "message": "Аудио контролът не е наличен на системни страници."
+  },
+  "bannerReload": {
+    "message": "Презаредете раздела, за да активирате аудио контрола."
+  },
+  "bannerReloadBtn": {
+    "message": "Презареди"
+  },
+  "bannerCors": {
+    "message": "Аудиото е блокирано от CORS ограничения."
+  },
+  "bannerConflict": {
+    "message": "Друго разширение вече управлява този звук."
+  },
+  "quickPresetAria": {
+    "message": "Задай сила"
+  },
+  "volumeSliderAria": {
+    "message": "Ниво на звука"
   }
 }

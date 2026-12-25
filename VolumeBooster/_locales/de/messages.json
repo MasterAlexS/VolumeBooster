@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "1000% Extrem-Modus umschalten"
   },
-  "resetBtnTitle": {
-    "message": "Auf 100% setzen"
-  },
   "langSelectTitle": {
     "message": "Sprache ändern"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Synchronisiert!"
+  },
+  "autoApplyLabel": {
+    "message": "Auf dieser Website auto-anwenden"
+  },
+  "autoApplyTitle": {
+    "message": "Gespeicherte Einstellungen automatisch auf dieser Domain anwenden"
+  },
+  "clearSitesBtn": {
+    "message": "Gespeicherte Websites löschen"
+  },
+  "clearSitesConfirm": {
+    "message": "Löschen?"
+  },
+  "clearSitesDone": {
+    "message": "Gelöscht!"
+  },
+  "bannerRestricted": {
+    "message": "Audiosteuerung auf Systemseiten nicht verfügbar."
+  },
+  "bannerReload": {
+    "message": "Tab neu laden, um die Audiosteuerung zu aktivieren."
+  },
+  "bannerReloadBtn": {
+    "message": "Neu laden"
+  },
+  "bannerCors": {
+    "message": "Audio auf dieser Seite wird durch CORS blockiert."
+  },
+  "bannerConflict": {
+    "message": "Eine andere Audio-Erweiterung steuert dieses Medium bereits."
+  },
+  "quickPresetAria": {
+    "message": "Lautstärke einstellen auf"
+  },
+  "volumeSliderAria": {
+    "message": "Lautstärkepegel"
   }
 }

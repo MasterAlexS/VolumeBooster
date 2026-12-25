@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Вкл/Выкл 1000% Экстрим"
   },
-  "resetBtnTitle": {
-    "message": "Установить на 100%"
-  },
   "langSelectTitle": {
     "message": "Изменить язык"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Синхронизировано!"
+  },
+  "autoApplyLabel": {
+    "message": "Автоприменение на сайте"
+  },
+  "autoApplyTitle": {
+    "message": "Автоматически применять сохранённые настройки на этом домене"
+  },
+  "clearSitesBtn": {
+    "message": "Очистить сохранённые сайты"
+  },
+  "clearSitesConfirm": {
+    "message": "Очистить?"
+  },
+  "clearSitesDone": {
+    "message": "Очищено!"
+  },
+  "bannerRestricted": {
+    "message": "Управление звуком недоступно на системных страницах."
+  },
+  "bannerReload": {
+    "message": "Перезагрузите вкладку для активации звука."
+  },
+  "bannerReloadBtn": {
+    "message": "Обновить"
+  },
+  "bannerCors": {
+    "message": "Звук на этой странице заблокирован политикой CORS."
+  },
+  "bannerConflict": {
+    "message": "Другое расширение уже управляет этим медиа."
+  },
+  "quickPresetAria": {
+    "message": "Установить громкость"
+  },
+  "volumeSliderAria": {
+    "message": "Уровень громкости"
   }
 }

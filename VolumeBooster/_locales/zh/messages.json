@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "开启/关闭 1000% 极限模式"
   },
-  "resetBtnTitle": {
-    "message": "设置为 100%"
-  },
   "langSelectTitle": {
     "message": "更改语言"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ 已同步！"
+  },
+  "autoApplyLabel": {
+    "message": "在此网站自动应用"
+  },
+  "autoApplyTitle": {
+    "message": "打开此域名页面时自动应用已保存的设置"
+  },
+  "clearSitesBtn": {
+    "message": "清除已保存网站"
+  },
+  "clearSitesConfirm": {
+    "message": "清除？"
+  },
+  "clearSitesDone": {
+    "message": "已清除！"
+  },
+  "bannerRestricted": {
+    "message": "浏览器系统页面无法使用音频控制。"
+  },
+  "bannerReload": {
+    "message": "请重新加载此标签页以激活音频控制。"
+  },
+  "bannerReloadBtn": {
+    "message": "刷新"
+  },
+  "bannerCors": {
+    "message": "此页面的音频受跨域 (CORS) 限制无法处理。"
+  },
+  "bannerConflict": {
+    "message": "另一个音频扩展程序正在控制此媒体。"
+  },
+  "quickPresetAria": {
+    "message": "将音量设为"
+  },
+  "volumeSliderAria": {
+    "message": "音量大小"
   }
 }

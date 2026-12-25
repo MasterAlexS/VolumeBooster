@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Екстрим Режим"
   },
-  "resetBtnTitle": {
-    "message": "100%"
-  },
   "langSelectTitle": {
     "message": "Змінити мову"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Синхронізовано!"
+  },
+  "autoApplyLabel": {
+    "message": "Автозастосування на сайті"
+  },
+  "autoApplyTitle": {
+    "message": "Автоматично застосовувати збережені налаштування для цього домену"
+  },
+  "clearSitesBtn": {
+    "message": "Очистити збережені сайти"
+  },
+  "clearSitesConfirm": {
+    "message": "Очистити?"
+  },
+  "clearSitesDone": {
+    "message": "Очищено!"
+  },
+  "bannerRestricted": {
+    "message": "Керування звуком недоступне на системних сторінках."
+  },
+  "bannerReload": {
+    "message": "Перезавантажте вкладку для активації звуку."
+  },
+  "bannerReloadBtn": {
+    "message": "Оновити"
+  },
+  "bannerCors": {
+    "message": "Звук на сторінці заблоковано обмеженнями CORS."
+  },
+  "bannerConflict": {
+    "message": "Інше розширення вже керує цим медіа."
+  },
+  "quickPresetAria": {
+    "message": "Встановити гучність"
+  },
+  "volumeSliderAria": {
+    "message": "Рівень гучності"
   }
 }

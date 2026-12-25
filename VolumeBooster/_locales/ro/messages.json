@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Comută Modul Extrem 1000%"
   },
-  "resetBtnTitle": {
-    "message": "Setați la 100%"
-  },
   "langSelectTitle": {
     "message": "Schimbă Limba"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Sincronizat!"
+  },
+  "autoApplyLabel": {
+    "message": "Aplică automat pe acest site"
+  },
+  "autoApplyTitle": {
+    "message": "Aplică automat setările salvate la deschiderea paginilor de pe acest domeniu"
+  },
+  "clearSitesBtn": {
+    "message": "Șterge site-urile salvate"
+  },
+  "clearSitesConfirm": {
+    "message": "Ștergi?"
+  },
+  "clearSitesDone": {
+    "message": "Șters!"
+  },
+  "bannerRestricted": {
+    "message": "Controlul audio nu este disponibil pe paginile de sistem ale browserului."
+  },
+  "bannerReload": {
+    "message": "Reîncarcă acest tab pentru a activa controlul audio."
+  },
+  "bannerReloadBtn": {
+    "message": "Reîncarcă"
+  },
+  "bannerCors": {
+    "message": "Sunetul de pe această pagină este blocat de restricții CORS."
+  },
+  "bannerConflict": {
+    "message": "O altă extensie audio controlează deja acest conținut media."
+  },
+  "quickPresetAria": {
+    "message": "Setează volumul la"
+  },
+  "volumeSliderAria": {
+    "message": "Nivel volum"
   }
 }

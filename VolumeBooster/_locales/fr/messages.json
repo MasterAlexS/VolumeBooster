@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Basculer Mode Extrême 1000%"
   },
-  "resetBtnTitle": {
-    "message": "Définir à 100%"
-  },
   "langSelectTitle": {
     "message": "Changer de Langue"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Synchronisé !"
+  },
+  "autoApplyLabel": {
+    "message": "Appliquer auto sur ce site"
+  },
+  "autoApplyTitle": {
+    "message": "Appliquer automatiquement les réglages enregistrés sur ce domaine"
+  },
+  "clearSitesBtn": {
+    "message": "Effacer les sites enregistrés"
+  },
+  "clearSitesConfirm": {
+    "message": "Effacer ?"
+  },
+  "clearSitesDone": {
+    "message": "Effacé !"
+  },
+  "bannerRestricted": {
+    "message": "Le contrôle audio est indisponible sur les pages système."
+  },
+  "bannerReload": {
+    "message": "Rechargez cet onglet pour activer le contrôle audio."
+  },
+  "bannerReloadBtn": {
+    "message": "Recharger"
+  },
+  "bannerCors": {
+    "message": "L'audio de cette page est bloqué par des restrictions CORS."
+  },
+  "bannerConflict": {
+    "message": "Une autre extension audio contrôle déjà ce média."
+  },
+  "quickPresetAria": {
+    "message": "Régler le volume à"
+  },
+  "volumeSliderAria": {
+    "message": "Niveau du volume"
   }
 }

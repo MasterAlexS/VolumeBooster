@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "Modi Kali"
   },
-  "resetBtnTitle": {
-    "message": "Weka 100%"
-  },
   "langSelectTitle": {
     "message": "Badilisha Lugha"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ Imesawazishwa!"
+  },
+  "autoApplyLabel": {
+    "message": "Tumia kiotomatiki hapa"
+  },
+  "autoApplyTitle": {
+    "message": "Tumia mipangilio iliyohifadhiwa kiotomatiki kwenye kikoa hiki"
+  },
+  "clearSitesBtn": {
+    "message": "Futa tovuti zilizohifadhiwa"
+  },
+  "clearSitesConfirm": {
+    "message": "Futa?"
+  },
+  "clearSitesDone": {
+    "message": "Imefutwa!"
+  },
+  "bannerRestricted": {
+    "message": "Udhibiti wa sauti haupatikani kwenye kurasa za mfumo."
+  },
+  "bannerReload": {
+    "message": "Pakia upya kichupo hiki ili kuwasha udhibiti wa sauti."
+  },
+  "bannerReloadBtn": {
+    "message": "Pakia upya"
+  },
+  "bannerCors": {
+    "message": "Sauti imezuiwa na vikwazo vya CORS."
+  },
+  "bannerConflict": {
+    "message": "Kiendelezi kingine tayari kinadhibiti sauti hii."
+  },
+  "quickPresetAria": {
+    "message": "Weka sauti kuwa"
+  },
+  "volumeSliderAria": {
+    "message": "Kiwango cha sauti"
   }
 }

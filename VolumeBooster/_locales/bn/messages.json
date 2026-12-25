@@ -35,9 +35,6 @@
   "extremeToggleTitle": {
     "message": "চরম মোড"
   },
-  "resetBtnTitle": {
-    "message": "100% সেট করুন"
-  },
   "langSelectTitle": {
     "message": "ভাষা পরিবর্তন করুন"
   },
@@ -49,5 +46,41 @@
   },
   "syncSuccess": {
     "message": "✓ সিঙ্ক হয়েছে!"
+  },
+  "autoApplyLabel": {
+    "message": "এই সাইটে স্বয়ংক্রিয়ভাবে প্রয়োগ করুন"
+  },
+  "autoApplyTitle": {
+    "message": "এই ডোমেইনে সংরক্ষিত সেটিংস স্বয়ংক্রিয়ভাবে প্রয়োগ করুন"
+  },
+  "clearSitesBtn": {
+    "message": "সংরক্ষিত সাইট মুছুন"
+  },
+  "clearSitesConfirm": {
+    "message": "মুছবেন?"
+  },
+  "clearSitesDone": {
+    "message": "মুছে ফেলা হয়েছে!"
+  },
+  "bannerRestricted": {
+    "message": "সিস্টেম পৃষ্ঠায় অডিও নিয়ন্ত্রণ উপলব্ধ নয়।"
+  },
+  "bannerReload": {
+    "message": "অডিও নিয়ন্ত্রণ সক্রিয় করতে এই ট্যাবটি রিলোড করুন।"
+  },
+  "bannerReloadBtn": {
+    "message": "রিলোড"
+  },
+  "bannerCors": {
+    "message": "CORS সীমাবদ্ধতার কারণে অডিও ব্লক করা হয়েছে।"
+  },
+  "bannerConflict": {
+    "message": "অন্য একটি অডিও এক্সটেনশন ইতিমধ্যে এই মিডিয়া নিয়ন্ত্রণ করছে।"
+  },
+  "quickPresetAria": {
+    "message": "ভলিউম নির্ধারণ করুন"
+  },
+  "volumeSliderAria": {
+    "message": "ভলিউমের মাত্রা"
   }
 }
